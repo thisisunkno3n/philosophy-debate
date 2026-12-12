@@ -1,7 +1,94 @@
-.venv/
-smoke_runs/
-runs/
+# Python
 __pycache__/
 *.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenvs and env files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.secret
+secrets/
+.secrets/
+api_key*.txt
+*_api_key*.txt
+*.apikey
+.netrc
+# Kaggle API credentials: only a top-level kaggle.json or a ~/.kaggle-style folder.
+# configs/kaggle.json is a pipeline config and must stay tracked.
+/kaggle.json
+.kaggle/
+# Hugging Face token files
+.huggingface/
+hf_token
+.hf_token
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+checkpoints/
+adapters/
+outputs/
+# Local copies of Kaggle /kaggle/working output
+kaggle/working/
+/working/
+
+# Hugging Face and torch caches
+.cache/
+/hf/
+hf_cache/
+.hf_cache/
+huggingface/
+torch_cache/
+.torch/
+
+# Experiment tracking
+wandb/
+mlruns/
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Pipeline outputs (runs/ already covers its generated plots and reports;
+# the explicit patterns keep them ignored if runs/ is ever narrowed)
+runs/
+smoke_runs/
+runs/**/report/
+runs/**/*.png
+runs/**/*.pdf
+runs/**/*.html
+
+# Archives
 *.zip
