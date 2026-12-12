@@ -94,6 +94,10 @@ class Config:
 
     # ------------------------------------------------------------------
     def __post_init__(self) -> None:
+        # --set parallel_judges=true is parsed as JSON, so it arrives as a bool
+        self.parallel_judges = str(self.parallel_judges).lower()
+        if self.parallel_judges not in ("auto", "true", "false"):
+            raise ValueError(f"parallel_judges must be auto, true or false, got {self.parallel_judges!r}")
         if "{seed}" in self.run_name:
             self.run_name = self.run_name.replace("{seed}", str(self.seed))
         bad = [k for k in self.heldout_judges if not HELDOUT_KEY.fullmatch(k)]

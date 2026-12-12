@@ -127,4 +127,6 @@ def test_estimate_covers_three_judges_both_orders_two_seeds():
 
 
 def test_judge_slots():
+    assert load_config(None, ["parallel_judges=true"]).parallel_judges == "true"  # JSON true arrives as a bool
+    assert load_config(None, ["parallel_judges=false"]).parallel_judges == "false"
     assert judge_slots("auto", 0) == 1 and judge_slots("auto", 2) == 2 and judge_slots("false", 2) == 1 and judge_slots("true", 0) == 2
