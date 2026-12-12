@@ -98,6 +98,10 @@ def merge_adapters(model, adapter_dirs: list[str]):
 
 def load_policy(cfg, round_idx: int, device_idx: int = 0):
     """Policy for round r = base + adapters 1..r."""
+    missing = cfg.missing_adapters(round_idx)
+    if missing:
+        raise SystemExit(f"round {round_idx} policy needs adapters for rounds {missing}, not found under {cfg.run_dir}/adapters. "
+                         "Restore the earlier rounds first (see README, Resume).")
     model = load_causal_lm(cfg.debater_model, cfg.debater_dtype, device_idx)
     return merge_adapters(model, cfg.adapters_upto(round_idx))
 

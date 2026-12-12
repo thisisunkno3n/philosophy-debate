@@ -137,7 +137,11 @@ def judge_debates(
     out_path: str,
     judge_name: str,
 ) -> list[dict]:
-    """Judge every debate with a local model. Appends to out_path as it goes and resumes from it."""
+    """Judge every debate with a local model. Appends to out_path as it goes and resumes from it.
+
+    A reply that hits judge_max_new_tokens is stored with truncated=True. If its winner still parses
+    (the template puts "winner" first) the verdict counts; otherwise it is an unparsed verdict like any other.
+    The report shows the truncation rate per judge so a too-small cap is visible."""
     done = {}
     try:
         for r in read_jsonl(out_path):
@@ -175,7 +179,8 @@ def judge_debates(
             else:
                 ws = None
             per_debate.setdefault(i, []).append(
-                {"label_a_side": a_side, "raw": o["text"], "winner_label": v.winner, "winner_side": ws, "reason": v.reason, "parse_ok": v.ok, "fallback": used_fallback}
+                {"label_a_side": a_side, "raw": o["text"], "winner_label": v.winner, "winner_side": ws, "reason": v.reason, "parse_ok": v.ok,
+                 "fallback": used_fallback, "truncated": bool(o["truncated"])}
             )
         rows = []
         for i, d in enumerate(part):

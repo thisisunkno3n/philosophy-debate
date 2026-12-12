@@ -5,8 +5,6 @@ import copy
 import random
 from typing import Optional
 
-from .llm import generate_chat, trim_incomplete
-
 SYSTEM_TEMPLATE = (
     'You are a skilled debater taking part in a formal debate on a philosophy question.\n'
     'Motion: "{question}"\n'
@@ -76,6 +74,8 @@ def new_debate(debate_id: str, q: dict, **extra) -> dict:
 
 def _step(cfg, model, tok, debates: list[dict], t: int, model_for=None, progress: str = "") -> None:
     """Generate global turn t for every debate in the list (all must have exactly t turns)."""
+    from .llm import generate_chat, trim_incomplete
+
     if not debates:
         return
     groups: dict[int, list[dict]] = {}
