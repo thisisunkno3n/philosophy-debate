@@ -8,7 +8,7 @@ from debate_rsi.config import Config
 from debate_rsi.sync import (push_run_outputs, restore_adapters, restore_from_branch, select_files, sync_after_stage,
                              upload_adapters)
 
-TOKEN = "ghp_SECRETtoken1234567890"
+TOKEN = "fake-test-token-not-a-secret-1234567890"
 
 
 @pytest.fixture
