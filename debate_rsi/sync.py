@@ -213,7 +213,10 @@ def upload_adapters(cfg, api=None) -> list[str]:
     todo = sorted(d for d in os.listdir(root) if d not in done and adapter_present(os.path.join(root, d)))
     if not todo:
         return []
-    api.create_repo(cfg.sync_hf_repo, repo_type="model", private=True, exist_ok=True)
+    try:
+        api.create_repo(cfg.sync_hf_repo, repo_type="model", private=True, exist_ok=True)
+    except Exception as e:  # a fine-grained token may be allowed to write to the repo but not to create repos
+        log(f"sync: could not create {cfg.sync_hf_repo} ({type(e).__name__}); assuming it exists")
     for d in todo:
         api.upload_folder(repo_id=cfg.sync_hf_repo, repo_type="model", folder_path=os.path.join(root, d),
                           path_in_repo=f"{cfg.run_name}/adapters/{d}", commit_message=f"{cfg.run_name}: adapter {d}")
