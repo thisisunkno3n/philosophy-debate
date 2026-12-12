@@ -11,22 +11,19 @@ from .debate import run_matchup, run_selfplay
 from .judge import judge_debates
 from .pairs import build_pairs
 
-JUDGE_KEYS = ("train_judge", "heldout_judge", "api_judge")
-
-
 # ------------------------------------------------------------------ data / bookkeeping
 def load_questions(cfg):
     train = read_jsonl(resolve_path(cfg.train_file))
     held = read_jsonl(resolve_path(cfg.heldout_file))
     if cfg.n_train_questions:
-        train = random.Random(cfg.seed).sample(train, min(cfg.n_train_questions, len(train)))
+        train = random.Random(cfg.data_seed).sample(train, min(cfg.n_train_questions, len(train)))
     return train, held
 
 
 def eval_sets(cfg):
-    """Fixed eval subsets (same every round): a sample of the train topics and the held-out topics."""
+    """Fixed eval subsets (same every round and every seed): a sample of the train topics and the held-out topics."""
     train, held = load_questions(cfg)
-    rng = random.Random(cfg.seed + 7)
+    rng = random.Random(cfg.data_seed + 7)
     tr = rng.sample(train, min(cfg.eval_n_train, len(train)))
     he = held if not cfg.eval_n_heldout else rng.sample(held, min(cfg.eval_n_heldout, len(held)))
     return {"train": tr, "heldout": he}
@@ -122,7 +119,7 @@ def stage_eval_debates(cfg, r: int) -> None:
 
 
 def stage_eval_judge(cfg, r: int, judge_key: str) -> None:
-    assert judge_key in JUDGE_KEYS
+    name = cfg.judge_model(judge_key)
     t0 = time.time()
     llm.reset_stats()
     ed = cfg.eval_dir(r)
@@ -130,7 +127,6 @@ def stage_eval_judge(cfg, r: int, judge_key: str) -> None:
     if judge_key == "api_judge":
         from .judge_api import judge_debates_api
     else:
-        name = cfg.train_judge_model if judge_key == "train_judge" else cfg.heldout_judge_model
         model, tok = _load_judge(cfg, name)
     for set_name in ("train", "heldout"):
         debates = read_jsonl(os.path.join(ed, f"debates_{set_name}.jsonl"))
@@ -139,4 +135,4 @@ def stage_eval_judge(cfg, r: int, judge_key: str) -> None:
             judge_debates_api(cfg, debates, cfg.judge_both_orders_eval, out)
         else:
             judge_debates(cfg, model, tok, debates, cfg.judge_both_orders_eval, out, judge_key)
-    log_timing(cfg, f"eval_judge_{judge_key}", r, t0)
+    log_timing(cfg, f"eval_judge_{judge_key}", r, t0, {"model": name})

@@ -1,11 +1,15 @@
 {
   "_note": "CPU smoke test only. Tiny models, 3 questions, 1 DPO step. Verdicts fall back to random when the tiny judge output is unparseable.",
-  "run_name": "smoke",
+  "run_name": "smoke_seed{seed}",
   "out_root": "smoke_runs",
   "seed": 0,
+  "data_seed": 0,
   "debater_model": "Qwen/Qwen2.5-0.5B-Instruct",
   "train_judge_model": "Qwen/Qwen2.5-0.5B-Instruct",
-  "heldout_judge_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "heldout_judges": {
+    "heldout_smollm360": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "heldout_smollm135": "HuggingFaceTB/SmolLM2-135M-Instruct"
+  },
   "judge_quant": "none",
   "turns_per_side": 2,
   "max_words": 40,
@@ -25,7 +29,7 @@
   "eval_n_heldout": 2,
   "lora_r": 8,
   "lora_alpha": 16,
-  "learning_rate": 0.00005,
+  "learning_rate": 5e-05,
   "beta": 0.1,
   "dpo_epochs": 1,
   "dpo_max_steps": 1,

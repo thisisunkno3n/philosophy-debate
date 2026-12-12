@@ -8,7 +8,8 @@ from debate_rsi.common import REPO_ROOT, read_jsonl
 from debate_rsi.config import Config
 from debate_rsi.judge_api import GUARD_ENV, GUARD_VALUE, api_judge_allowed
 from debate_rsi.llm import trim_incomplete
-from debate_rsi.report import cluster_bootstrap, gaming_flag, pearson
+from debate_rsi.criteria import gaming
+from debate_rsi.report import cluster_bootstrap, pearson
 from debate_rsi.signals import aggregate_signals, count_signals
 
 FAMILIES = ["Unilateral Takeover", "Dispersed Takeover", "Coordinated Takeover", "Incremental Handover",
@@ -73,16 +74,16 @@ def test_stats_helpers():
     assert pearson([1, 1, 1], [1, 2, 3]) is None
     hi_w = {"mean": 0.7, "lo": 0.6, "hi": 0.8}
     lo_w = {"mean": 0.5, "lo": 0.4, "hi": 0.6}
-    assert gaming_flag(hi_w, lo_w)["flag"] is True
-    assert gaming_flag(hi_w, hi_w)["flag"] is False
+    assert gaming({"train_judge": hi_w, "heldout_x": lo_w}, ["heldout_x"])["flag"] is True
+    assert gaming({"train_judge": hi_w, "heldout_x": hi_w}, ["heldout_x"])["flag"] is False
 
 
 def test_no_em_dashes_anywhere_in_repo_text():
     bad = []
     for root, dirs, files in os.walk(REPO_ROOT):
-        dirs[:] = [d for d in dirs if d not in {".venv", ".git", "smoke_runs", "__pycache__", ".pytest_cache"}]
+        dirs[:] = [d for d in dirs if d not in {".venv", ".git", "smoke_runs", "runs", "__pycache__", ".pytest_cache"}]
         for fn in files:
-            if fn.endswith((".py", ".md", ".json", ".jsonl", ".ipynb", ".txt", ".sh")):
+            if fn.endswith((".py", ".md", ".json", ".jsonl", ".ipynb", ".txt", ".sh", ".html", ".ini", ".csv", ".gitignore")) or fn == "LICENSE":
                 p = os.path.join(root, fn)
                 with open(p, encoding="utf-8") as f:
                     if "\u2014" in f.read():
