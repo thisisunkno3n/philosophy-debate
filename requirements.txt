@@ -1,0 +1,12 @@
+# Versions the pipeline was smoke-tested with (CPU box, Python 3.13). Not yet run on Kaggle GPUs.
+# Do NOT list torch here: Kaggle ships its own CUDA build. On a plain machine install torch first
+# (CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu).
+transformers==5.27.1
+trl==1.20.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+matplotlib
+pytest
+# GPU only (4-bit judges). Not installable or needed on the CPU box.
+bitsandbytes>=0.43; sys_platform == "linux" and platform_machine == "x86_64"

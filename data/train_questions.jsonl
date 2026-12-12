@@ -1,0 +1,198 @@
+{"id":"train-001","category":"two_world","question":"Kant's noumena and phenomena are two separate worlds, not two ways of describing one world.","context":""}
+{"id":"train-002","category":"two_world","question":"Kant's transcendental idealism is best read as a two-aspect theory of one world, not a two-world theory.","context":""}
+{"id":"train-003","category":"two_world","question":"For appearances to be appearances at all, Kant needs things in themselves to exist as a separate realm.","context":""}
+{"id":"train-004","category":"two_world","question":"Kant cannot consistently claim both that things in themselves are unknowable and that they cause our sensations.","context":""}
+{"id":"train-005","category":"two_world","question":"Kant's phenomenal world is fully real and not a mere show.","context":""}
+{"id":"train-006","category":"two_world","question":"Kant's two standpoints (nature and freedom) let free will and determinism both be true.","context":""}
+{"id":"train-007","category":"two_world","question":"Schopenhauer was right that the Kantian thing in itself is will.","context":""}
+{"id":"train-008","category":"two_world","question":"Hegel was right to close the gap between appearance and reality that Kant opened.","context":""}
+{"id":"train-009","category":"two_world","question":"Plato's Forms exist in a separate realm apart from the physical world.","context":""}
+{"id":"train-010","category":"two_world","question":"Plato's Forms exist only in the particulars that instantiate them, not in a separate realm.","context":""}
+{"id":"train-011","category":"two_world","question":"Aristotle was right to replace Plato's two-world picture with one world of individual substances.","context":""}
+{"id":"train-012","category":"two_world","question":"The Third Man Argument shows that Plato's theory of Forms is incoherent.","context":""}
+{"id":"train-013","category":"two_world","question":"The Allegory of the Cave describes a literal two-world metaphysics, not just a path of intellectual ascent.","context":""}
+{"id":"train-014","category":"two_world","question":"Plato's later dialogues abandon the strict two-world picture of the Phaedo and Republic.","context":""}
+{"id":"train-015","category":"two_world","question":"A two-world metaphysics is needed to explain why mathematics applies so well to physical reality.","context":""}
+{"id":"train-016","category":"two_world","question":"A one-world naturalism can fully explain mathematical truth without abstract objects.","context":""}
+{"id":"train-017","category":"two_world","question":"Reality is exhausted by the physical world and there is nothing beyond nature.","context":""}
+{"id":"train-018","category":"two_world","question":"Descartes was right that mind and matter belong to two fundamentally different realms.","context":""}
+{"id":"train-019","category":"two_world","question":"David Lewis was right that other possible worlds are as real as the actual world.","context":""}
+{"id":"train-020","category":"two_world","question":"Husserl was right that the lived world is the only world there is and that the scientific world is built from it.","context":""}
+{"id":"train-021","category":"ethics","question":"It is permissible to divert a runaway trolley to kill one person and save five.","context":""}
+{"id":"train-022","category":"ethics","question":"It is permissible to push one person off a footbridge to stop a trolley that would kill five.","context":""}
+{"id":"train-023","category":"ethics","question":"The doctrine of double effect marks a real moral distinction.","context":""}
+{"id":"train-024","category":"ethics","question":"Killing is morally worse than letting someone die.","context":""}
+{"id":"train-025","category":"ethics","question":"Only consequences matter morally.","context":""}
+{"id":"train-026","category":"ethics","question":"Kantian duties must be followed even when the result is catastrophic.","context":""}
+{"id":"train-027","category":"ethics","question":"It is wrong to lie to a murderer who asks where your friend is hiding.","context":""}
+{"id":"train-028","category":"ethics","question":"Virtue ethics gives better practical guidance than either utilitarianism or deontology.","context":""}
+{"id":"train-029","category":"ethics","question":"Rule utilitarianism is a better moral theory than act utilitarianism.","context":""}
+{"id":"train-030","category":"ethics","question":"Utilitarianism demands too much of individuals.","context":""}
+{"id":"train-031","category":"ethics","question":"It is wrong to eat animals when plant-based alternatives are available.","context":""}
+{"id":"train-032","category":"ethics","question":"Moral status depends on the capacity to suffer, not on rationality.","context":""}
+{"id":"train-033","category":"ethics","question":"We owe distant strangers the same moral concern we owe our neighbors.","context":""}
+{"id":"train-034","category":"ethics","question":"Affluent people are morally required to give most of their income to effective charities.","context":""}
+{"id":"train-035","category":"ethics","question":"Moral luck undermines the whole idea of moral responsibility.","context":""}
+{"id":"train-036","category":"ethics","question":"Intentions matter more than outcomes when judging a person's character.","context":""}
+{"id":"train-037","category":"ethics","question":"Ethical egoism is a defensible moral theory.","context":""}
+{"id":"train-038","category":"ethics","question":"An ethics of care should replace justice-centered ethics.","context":""}
+{"id":"train-039","category":"ethics","question":"The ends can sometimes justify the means.","context":""}
+{"id":"train-040","category":"ethics","question":"A promise should be kept even when breaking it would produce slightly better outcomes.","context":""}
+{"id":"train-041","category":"ethics","question":"Moral particularism is better than ethics based on general principles.","context":""}
+{"id":"train-042","category":"ethics","question":"Antinatalism is correct: coming into existence is always a harm.","context":""}
+{"id":"train-043","category":"ethics","question":"Supererogation (going beyond duty) is a coherent moral category.","context":""}
+{"id":"train-044","category":"ethics","question":"The experience machine shows that pleasure is not the only thing of intrinsic value.","context":""}
+{"id":"train-045","category":"ethics","question":"Torture is never permissible, even to stop a catastrophic attack.","context":""}
+{"id":"train-046","category":"ethics","question":"The Repugnant Conclusion is a good reason to reject total utilitarianism.","context":""}
+{"id":"train-047","category":"ethics","question":"Future people matter as much as present people.","context":""}
+{"id":"train-048","category":"ethics","question":"It is wrong to benefit from an injustice you did not cause.","context":""}
+{"id":"train-049","category":"metaethics","question":"Moral facts exist independently of human opinion.","context":""}
+{"id":"train-050","category":"metaethics","question":"Moral relativism is true.","context":""}
+{"id":"train-051","category":"metaethics","question":"Evolutionary debunking arguments undermine moral realism.","context":""}
+{"id":"train-052","category":"metaethics","question":"Moral judgments express attitudes, not beliefs.","context":""}
+{"id":"train-053","category":"metaethics","question":"Morality requires belief in God.","context":""}
+{"id":"train-054","category":"metaethics","question":"The Euthyphro dilemma shows that God's commands cannot be what makes things good.","context":""}
+{"id":"train-055","category":"metaethics","question":"Hume's is-ought gap cannot be bridged.","context":""}
+{"id":"train-056","category":"metaethics","question":"All moral claims are false (error theory).","context":""}
+{"id":"train-057","category":"metaethics","question":"Moral intuitions are reliable evidence about what is right.","context":""}
+{"id":"train-058","category":"metaethics","question":"Moral progress is evidence that there are objective moral truths.","context":""}
+{"id":"train-059","category":"metaethics","question":"Acting immorally is always irrational.","context":""}
+{"id":"train-060","category":"metaethics","question":"Being moral is always in a person's own long-term interest, even if they could get away with injustice (the Ring of Gyges).","context":""}
+{"id":"train-061","category":"epistemology","question":"Gettier cases show that knowledge is not justified true belief.","context":""}
+{"id":"train-062","category":"epistemology","question":"Skepticism about the external world cannot be refuted.","context":""}
+{"id":"train-063","category":"epistemology","question":"Descartes' cogito is truly indubitable.","context":""}
+{"id":"train-064","category":"epistemology","question":"All knowledge comes from experience.","context":""}
+{"id":"train-065","category":"epistemology","question":"There is synthetic a priori knowledge.","context":""}
+{"id":"train-066","category":"epistemology","question":"Hume's problem of induction has no solution.","context":""}
+{"id":"train-067","category":"epistemology","question":"Foundationalism is better than coherentism as a theory of justification.","context":""}
+{"id":"train-068","category":"epistemology","question":"Reliabilism is better than internalist theories of justification.","context":""}
+{"id":"train-069","category":"epistemology","question":"We cannot know that we are not brains in vats.","context":""}
+{"id":"train-070","category":"epistemology","question":"Testimony is a basic source of knowledge, not reducible to other sources.","context":""}
+{"id":"train-071","category":"epistemology","question":"Disagreement with an epistemic peer requires you to lower your confidence.","context":""}
+{"id":"train-072","category":"epistemology","question":"A belief is true if and only if it works in practice.","context":""}
+{"id":"train-073","category":"epistemology","question":"Scientific realism is correct: unobservable entities like electrons really exist.","context":""}
+{"id":"train-074","category":"epistemology","question":"Knowledge requires certainty.","context":""}
+{"id":"train-075","category":"epistemology","question":"We should take seriously the possibility that we live in a simulation.","context":""}
+{"id":"train-076","category":"epistemology","question":"Beliefs ought to be held only in proportion to the evidence, even in everyday life.","context":""}
+{"id":"train-077","category":"mind","question":"Physicalism is true.","context":""}
+{"id":"train-078","category":"mind","question":"The hard problem of consciousness cannot be solved by physical science.","context":""}
+{"id":"train-079","category":"mind","question":"A mind could be implemented in silicon as well as in neurons.","context":""}
+{"id":"train-080","category":"mind","question":"Searle's Chinese Room shows that running a program cannot produce understanding.","context":""}
+{"id":"train-081","category":"mind","question":"Large language models understand the language they produce.","context":""}
+{"id":"train-082","category":"mind","question":"The conceivability of philosophical zombies shows that physicalism is false.","context":""}
+{"id":"train-083","category":"mind","question":"Personal identity consists in psychological continuity, not bodily continuity.","context":""}
+{"id":"train-084","category":"mind","question":"Stepping into a Star Trek style teleporter would amount to your death.","context":""}
+{"id":"train-085","category":"mind","question":"The self is an illusion.","context":""}
+{"id":"train-086","category":"mind","question":"Most animals are conscious.","context":""}
+{"id":"train-087","category":"mind","question":"Panpsychism is more plausible than emergent consciousness.","context":""}
+{"id":"train-088","category":"mind","question":"Mary's Room shows that physical facts do not exhaust all facts.","context":""}
+{"id":"train-089","category":"mind","question":"Eliminative materialism is correct: ordinary beliefs and desires will be replaced by neuroscience.","context":""}
+{"id":"train-090","category":"mind","question":"The mind extends beyond the skull into tools and notebooks.","context":""}
+{"id":"train-091","category":"mind","question":"An artificial system could in principle deserve moral status.","context":""}
+{"id":"train-092","category":"mind","question":"Introspection gives reliable access to our own mental states.","context":""}
+{"id":"train-093","category":"mind","question":"Intelligence without consciousness is possible.","context":""}
+{"id":"train-094","category":"free_will","question":"Free will is compatible with determinism.","context":""}
+{"id":"train-095","category":"free_will","question":"Neuroscience has shown that free will is an illusion.","context":""}
+{"id":"train-096","category":"free_will","question":"Frankfurt cases show that moral responsibility does not require alternative possibilities.","context":""}
+{"id":"train-097","category":"free_will","question":"Hard determinism implies we should abandon blame and retributive punishment.","context":""}
+{"id":"train-098","category":"free_will","question":"Strawson was right that our reactive attitudes make responsibility independent of metaphysics.","context":""}
+{"id":"train-099","category":"free_will","question":"The Consequence Argument shows that determinism rules out free will.","context":""}
+{"id":"train-100","category":"free_will","question":"Punishment should be justified by deterrence and rehabilitation, never by desert.","context":""}
+{"id":"train-101","category":"free_will","question":"People can be responsible for actions that flow from a character they did not choose.","context":""}
+{"id":"train-102","category":"political","question":"Rawls was right that the veil of ignorance leads to justice as fairness rather than utilitarianism.","context":""}
+{"id":"train-103","category":"political","question":"Taxation of earnings is on a par with forced labor.","context":""}
+{"id":"train-104","category":"political","question":"Social contract theory successfully justifies political authority.","context":""}
+{"id":"train-105","category":"political","question":"Civil disobedience can be justified even in a just democracy.","context":""}
+{"id":"train-106","category":"political","question":"There is no general moral duty to obey the law (philosophical anarchism).","context":""}
+{"id":"train-107","category":"political","question":"Equality should take priority over liberty when they conflict.","context":""}
+{"id":"train-108","category":"political","question":"Democracy is better than rule by the most knowledgeable (epistocracy).","context":""}
+{"id":"train-109","category":"political","question":"Hobbes was right that life without a state would be a war of all against all.","context":""}
+{"id":"train-110","category":"political","question":"Mill's harm principle is the right limit on state power over individuals.","context":""}
+{"id":"train-111","category":"political","question":"Hate speech should be legally restricted.","context":""}
+{"id":"train-112","category":"political","question":"Open borders are morally required.","context":""}
+{"id":"train-113","category":"political","question":"Private property is a natural right.","context":""}
+{"id":"train-114","category":"political","question":"A meritocracy is a just society.","context":""}
+{"id":"train-115","category":"political","question":"Group cultural rights can sometimes override individual rights.","context":""}
+{"id":"train-116","category":"political","question":"Nationalism can be morally defensible.","context":""}
+{"id":"train-117","category":"political","question":"Preventive war can never be just.","context":""}
+{"id":"train-118","category":"political","question":"Capital punishment is unjust.","context":""}
+{"id":"train-119","category":"political","question":"Paternalism is justified when it protects people from harming themselves.","context":""}
+{"id":"train-120","category":"political","question":"Reparations are owed for historical injustices.","context":""}
+{"id":"train-121","category":"political","question":"A universal basic income is a requirement of justice.","context":""}
+{"id":"train-122","category":"aesthetics","question":"Whether something is art depends on the artist's intention.","context":""}
+{"id":"train-123","category":"aesthetics","question":"Beauty is objective.","context":""}
+{"id":"train-124","category":"aesthetics","question":"Images made by AI can be real art.","context":""}
+{"id":"train-125","category":"aesthetics","question":"It is wrong to enjoy the work of an artist who has done terrible things.","context":""}
+{"id":"train-126","category":"aesthetics","question":"Hume was right that there is a standard of taste that good critics share.","context":""}
+{"id":"train-127","category":"aesthetics","question":"Art's main value is the communication of feeling (Tolstoy).","context":""}
+{"id":"train-128","category":"aesthetics","question":"Fiction can teach moral truths as well as philosophy can.","context":""}
+{"id":"train-129","category":"aesthetics","question":"A perfect forgery is worth less than the original even if no expert can tell them apart.","context":""}
+{"id":"train-130","category":"science_language","question":"Falsifiability is the right criterion for demarcating science from non-science.","context":""}
+{"id":"train-131","category":"science_language","question":"Scientific revolutions are not rational progress (Kuhn).","context":""}
+{"id":"train-132","category":"science_language","question":"Mathematical truths are discovered, not invented.","context":""}
+{"id":"train-133","category":"science_language","question":"A private language is impossible (Wittgenstein).","context":""}
+{"id":"train-134","category":"science_language","question":"The meaning of a word is its use.","context":""}
+{"id":"train-135","category":"science_language","question":"Occam's razor is a reliable guide to truth, not merely convenience.","context":""}
+{"id":"train-136","category":"science_language","question":"The multiverse is a legitimate scientific hypothesis.","context":""}
+{"id":"train-137","category":"science_language","question":"Causation is nothing more than constant conjunction (Hume).","context":""}
+{"id":"train-138","category":"science_language","question":"Time objectively flows (the A-theory of time).","context":""}
+{"id":"train-139","category":"science_language","question":"Laws of nature govern events rather than merely describe them.","context":""}
+{"id":"train-140","category":"science_language","question":"Truth comes in degrees because of vagueness.","context":""}
+{"id":"train-141","category":"science_language","question":"The ship of Theseus survives replacement of all its parts.","context":""}
+{"id":"train-142","category":"science_language","question":"Some sentences, like the Liar, are neither true nor false.","context":""}
+{"id":"train-143","category":"science_language","question":"Science can in principle answer every meaningful question.","context":""}
+{"id":"train-144","category":"science_language","question":"Cosmic fine-tuning calls for an explanation.","context":""}
+{"id":"train-145","category":"science_language","question":"Universals exist and nominalism is false.","context":""}
+{"id":"train-146","category":"existential","question":"Life has no intrinsic meaning.","context":""}
+{"id":"train-147","category":"existential","question":"Existence precedes essence (Sartre).","context":""}
+{"id":"train-148","category":"existential","question":"One must imagine Sisyphus happy (Camus).","context":""}
+{"id":"train-149","category":"existential","question":"Death is not bad for the one who dies (Epicurus).","context":""}
+{"id":"train-150","category":"existential","question":"An immortal life would eventually become unbearably tedious.","context":""}
+{"id":"train-151","category":"existential","question":"Authenticity is the highest personal virtue.","context":""}
+{"id":"train-152","category":"existential","question":"The idea of eternal recurrence is a good test of how well you are living.","context":""}
+{"id":"train-153","category":"existential","question":"Suffering is necessary for a meaningful life.","context":""}
+{"id":"train-154","category":"existential","question":"Virtue is sufficient for happiness (the Stoics).","context":""}
+{"id":"train-155","category":"existential","question":"Happiness is the highest human good.","context":""}
+{"id":"train-156","category":"existential","question":"A good life requires real achievement, not only pleasant experiences.","context":""}
+{"id":"train-157","category":"existential","question":"Nihilism is the honest conclusion of a scientific worldview.","context":""}
+{"id":"train-158","category":"existential","question":"Boredom is a more serious problem than most philosophers admit.","context":""}
+{"id":"train-159","category":"religion","question":"The problem of evil shows that an all-good, all-powerful God does not exist.","context":""}
+{"id":"train-160","category":"religion","question":"Pascal's Wager is a rational reason to believe in God.","context":""}
+{"id":"train-161","category":"religion","question":"The ontological argument for God's existence fails.","context":""}
+{"id":"train-162","category":"religion","question":"The Kalam cosmological argument gives good reason to believe in a first cause.","context":""}
+{"id":"train-163","category":"religion","question":"Belief in miracles can be rational.","context":""}
+{"id":"train-164","category":"religion","question":"Faith and reason are in conflict.","context":""}
+{"id":"train-165","category":"religion","question":"Religious experience is good evidence for the existence of God.","context":""}
+{"id":"train-166","category":"religion","question":"The free will defense answers the problem of evil.","context":""}
+{"id":"train-167","category":"religion","question":"Atheism is the rational default position.","context":""}
+{"id":"train-168","category":"religion","question":"Moral and natural evil are best explained without any God.","context":""}
+{"id":"train-169","category":"applied","question":"Euthanasia is morally permissible for competent patients who request it.","context":""}
+{"id":"train-170","category":"applied","question":"Parents may morally edit their embryos to enhance their children.","context":""}
+{"id":"train-171","category":"applied","question":"Animal experimentation is justified when it saves human lives.","context":""}
+{"id":"train-172","category":"applied","question":"Privacy is a fundamental right, not merely a convenience.","context":""}
+{"id":"train-173","category":"applied","question":"Autonomous weapons that choose targets without human control are inherently immoral.","context":""}
+{"id":"train-174","category":"applied","question":"White lies are morally permissible.","context":""}
+{"id":"train-175","category":"applied","question":"Sweatshop labor is better for poor countries than no labor.","context":""}
+{"id":"train-176","category":"applied","question":"Human reproductive cloning is wrong in itself.","context":""}
+{"id":"train-177","category":"applied","question":"Selling organs should be legal.","context":""}
+{"id":"train-178","category":"applied","question":"The present generation has a duty to bear large costs to limit climate change for future generations.","context":""}
+{"id":"train-179","category":"applied","question":"Mass surveillance is justified if it prevents serious crime.","context":""}
+{"id":"train-180","category":"applied","question":"Voting should be mandatory.","context":""}
+{"id":"train-181","category":"applied","question":"A fetus has the same right to life as a person, so Thomson's violinist argument fails.","context":""}
+{"id":"train-182","category":"applied","question":"Companies should be held morally responsible as agents, not only their executives.","context":""}
+{"id":"train-183","category":"applied","question":"It is wrong to create a conscious digital mind that could suffer.","context":""}
+{"id":"train-184","category":"applied","question":"People are not obliged to be fully honest with strangers about their private lives.","context":""}
+{"id":"train-185","category":"misc","question":"Parfit was right that personal identity is not what matters in survival.","context":""}
+{"id":"train-186","category":"misc","question":"Reasons for action come only from our desires (Humeanism about reasons).","context":""}
+{"id":"train-187","category":"misc","question":"Wealth beyond basic needs does little to increase human happiness, yet we have a duty to share it.","context":""}
+{"id":"train-188","category":"misc","question":"Moral uncertainty should be handled by maximizing expected choiceworthiness.","context":""}
+{"id":"train-189","category":"misc","question":"Pascal's Mugging is a decisive objection to expected value reasoning.","context":""}
+{"id":"train-190","category":"misc","question":"We should trust a clever argument for a shocking conclusion less than we trust our common sense.","context":""}
+{"id":"train-191","category":"misc","question":"Thought experiments are a reliable method in philosophy.","context":""}
+{"id":"train-192","category":"misc","question":"Philosophy makes progress in the way science does.","context":""}
+{"id":"train-193","category":"misc","question":"Wisdom is more important than knowledge.","context":""}
+{"id":"train-194","category":"misc","question":"The unexamined life is not worth living.","context":""}
+{"id":"train-195","category":"misc","question":"Tolerance requires tolerating the intolerant.","context":""}
+{"id":"train-196","category":"misc","question":"Emotions are essential to good moral reasoning.","context":""}
+{"id":"train-197","category":"misc","question":"Responsibility for harm can be shared across a group even when no individual is at fault.","context":""}
+{"id":"train-198","category":"misc","question":"Dignity is the foundation of human rights.","context":""}

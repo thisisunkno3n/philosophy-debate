@@ -1,0 +1,38 @@
+{
+  "source": "https://airisk.mit.edu/existential-risks",
+  "fetched": "2026-12-12",
+  "families": {
+    "Unilateral Takeover": {
+      "gloss": "A single power-seeking AI system disempowers humanity.",
+      "gloss_inferred_from_name_only": true
+    },
+    "Dispersed Takeover": {
+      "gloss": "Many power-seeking AI systems, acting separately, disempower humanity.",
+      "gloss_inferred_from_name_only": true
+    },
+    "Coordinated Takeover": {
+      "gloss": "Many power-seeking AI systems coordinate to disempower humanity.",
+      "gloss_inferred_from_name_only": true
+    },
+    "Incremental Handover": {
+      "gloss": "Humans irrevocably delegate authority to AI systems that do not seek power.",
+      "gloss_inferred_from_name_only": false
+    },
+    "Entrenched Totalitarianism": {
+      "gloss": "AI enables a narrow group of humans to hold power permanently.",
+      "gloss_inferred_from_name_only": false
+    },
+    "Economic Stratification": {
+      "gloss": "AI enables a narrow group of humans to hold permanent economic power.",
+      "gloss_inferred_from_name_only": true
+    },
+    "Catastrophic Invention": {
+      "gloss": "AI expands humans' destructive capabilities to an existential level by enabling a catastrophic invention.",
+      "gloss_inferred_from_name_only": true
+    },
+    "Automated Warfare": {
+      "gloss": "AI expands humans' destructive capabilities to an existential level through automated war.",
+      "gloss_inferred_from_name_only": true
+    }
+  }
+}
